@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Hydro Flask",
+    "volume": "750ml",
+    "material": "Stainless Steel",
+    "price": 29.99,
+    "img": "https://via.placeholder.com/150?text=Hydro+Flask"
+  },
+  {
+    "id": 2,
+    "name": "Nalgene Tritan",
+    "volume": "1L",
+    "material": "Plastic (BPA-free)",
+    "price": 14.95,
+    "img": "https://via.placeholder.com/150?text=Nalgene+Tritan"
+  },
+  {
+    "id": 3,
+    "name": "Contigo Chill",
+    "volume": "590ml",
+    "material": "Stainless Steel",
+    "price": 22.5,
+    "img": "https://via.placeholder.com/150?text=Contigo+Chill"
+  },
+  {
+    "id": 4,
+    "name": "CamelBak Eddy+",
+    "volume": "750ml",
+    "material": "Plastic (BPA-free)",
+    "price": 16.0,
+    "img": "https://via.placeholder.com/150?text=CamelBak+Eddy+"
+  },
+  {
+    "id": 5,
+    "name": "ThermoFlask",
+    "volume": "710ml",
+    "material": "Stainless Steel",
+    "price": 24.99,
+    "img": "https://via.placeholder.com/150?text=ThermoFlask"
+  }
+]
